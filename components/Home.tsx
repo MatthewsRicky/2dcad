@@ -1,14 +1,14 @@
-import React from "react";
-import Navbar from "./Navbar";
-import Image from "next/image";
+
 import Hero from "./Hero";
 import Introduction from "./Introduction";
+import Categories from "./Categories";
 
 export default function Home() {
   return (
     <main>
     <Hero />
     <Introduction />
+    <Categories />
     </main>
   );
 }
