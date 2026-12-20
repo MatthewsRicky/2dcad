@@ -1,7 +1,10 @@
-import React from "react";
+"use client"
+
+import React, { useState } from "react";
 import Image from "next/image";
 
 export default function Categories() {
+  const [selectedCategory, setSelectedCategory] = useState(null);
   return (
     <div className="flex flex-col justify-center items-center gap-4 my-10">
       <h2 className="text-2xl font-bold mb-4">Categories</h2>
