@@ -42,7 +42,7 @@ export default function Navbar() {
         </button>
       </div>
 
-      <nav className="relative hidden bg-orange-100/50 lg:flex justify-around p-2 h-16 my-4 items-center w-[90%] xl:w-[80%] mx-auto rounded-md shadow-md shadow-amber-950/40">
+      <nav className="relative hidden bg-orange-100/50 lg:flex justify-around p-2 h-24 my-4 items-center w-[90%] xl:w-[80%] mx-auto rounded-md shadow-md shadow-amber-950/40">
         <Link href="/" className="hidden lg:flex">
           <h1 className=" flex items-baseline mx-auto justify-around uppercase font-bold w-55 text-center rounded-sm bg-dark-background text-white py-2 shadow-md shadow-amber-950/40 transition-all duration-300 hover:bg-orange-500 hover:shadow-lg hover:shadow-amber-950/50">
             <span className="border-2 p-2 rounded-b-lg">CD</span>
